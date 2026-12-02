@@ -1,0 +1,7 @@
+{
+  "name": "example-nodes",
+  "version": "1.0.0",
+  "description": "Example NuraFlow node package: text helpers and an ASCII-art title card.",
+  "module": "example_nodes",
+  "aiPack": false
+}
